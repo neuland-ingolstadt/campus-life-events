@@ -17,7 +17,7 @@ export function UnifiedFooter({
 	const links = {
 		impressum: 'https://neuland-ingolstadt.de/legal/impressum',
 		privacy: 'https://neuland-ingolstadt.de/legal/datenschutz',
-		status: 'http://status.neuland.ing'
+		status: 'https://status.neuland.ing'
 	}
 
 	const getFooterClasses = () => {
