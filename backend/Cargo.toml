@@ -14,11 +14,11 @@ dotenvy = "=0.15.7"
 serde = { version = "=1.0.230", features = ["derive"] }
 serde_json = "=1.0.157"
 sqlx = { version = "=0.9.1", features = ["runtime-tokio", "tls-rustls-aws-lc-rs", "postgres", "chrono", "uuid", "migrate"] }
-tokio = { version = "=1.55.0", features = ["full"] }
+tokio = { version = "=1.55.1", features = ["full"] }
 tower-http = { version = "=0.7.1", features = ["cors", "set-header"] }
 uuid = { version = "=1.30.0", features = ["serde", "v4"] }
-thiserror = "=2.0.24"
-redis = { version = "=1.8.5", features = ["tokio-comp"] }
+thiserror = "=2.0.27"
+redis = { version = "=1.8.6", features = ["tokio-comp"] }
 utoipa = { version = "=6.0.0", features = ["chrono", "uuid"] }
 utoipa-swagger-ui = { version = "=10.0.2", features = ["axum", "vendored"] }
 tracing = "=0.1.45"
@@ -29,9 +29,9 @@ getrandom = "=0.4.4"
 time = "=0.3.55"
 cookie = "=0.18.4"
 password_policy = "=0.1.0"
-lettre = { version = "=0.11.26", default-features = false, features = ["builder", "smtp-transport", "tokio1", "tokio1-rustls", "rustls-native-certs", "aws-lc-rs"] }
+lettre = { version = "=0.11.27", default-features = false, features = ["builder", "smtp-transport", "tokio1", "tokio1-rustls", "rustls-native-certs", "aws-lc-rs"] }
 base64 = "=0.23.1"
 hmac = "=0.13.0"
 sha2 = "=0.11.3"
-icalendar = "=0.17.18"
+icalendar = "=0.17.22"
 chrono-tz = "=0.10.4"
